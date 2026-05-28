@@ -1,0 +1,328 @@
+:root {
+    --y-black: #050505;
+    --y-white: #ffffff;
+    --y-grey: #1a1a1a;
+    --y-text-muted: #666;
+}
+
+body {
+    background-color: var(--y-black);
+    color: var(--y-white);
+    font-family: 'Inter', sans-serif; /* Или системный шрифт */
+    letter-spacing: -0.02em;
+}
+
+/* Убираем весь "пластик" Bootstrap */
+.card, .btn, .form-control, .modal-content, .list-group-item {
+    border-radius: 0 !important;
+    border: 1px solid #222 !important;
+}
+
+/* Кнопки в стиле Йоджи: только текст и линии */
+.btn-yohji {
+    background: transparent;
+    color: var(--y-white);
+    border: 1px solid var(--y-white) !important;
+    padding: 12px 30px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    transition: all 0.5s ease;
+}
+
+/* Асимметрия сетки */
+@media (min-width: 992px) {
+    .y-grid .col-md-3:nth-child(odd) { margin-top: 50px; }
+    .y-grid .col-md-3:nth-child(even) { margin-top: 0px; }
+}
+.navbar {
+    background-color: #000 !important;
+    border-bottom: 1px solid #1a1a1a !important; /* Тонкая грань */
+    padding: 20px 0;
+}
+.nav-link {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    font-weight: 300;
+    color: #666 !important;
+    transition: color 0.4s;
+}
+.nav-link:hover {
+    color: #fff !important;
+}
+/* Добавь это в свой CSS */
+.btn-add-y {
+    background: none;
+    border: none;
+    color: #444;
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    padding: 0;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+.btn-add-y:hover {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+}
+.y-img:hover {
+    filter: grayscale(0%) !important;
+    transform: scale(1.02);
+}
+/* Контейнер изображения */
+.y-img-container {
+    position: relative;
+    height: 350px; /* Делаем карточки более вытянутыми, как в модельных каталогах */
+    overflow: hidden;
+    background-color: #000;
+}
+
+/* Цена: мелкий шрифт, белый блок, без скруглений */
+.y-price-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #fff;
+    color: #000;
+    padding: 5px 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Заголовок: тонкий и строгий */
+.y-title {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: 300;
+    color: #fff;
+}
+
+/* Ссылки и кнопки: убираем кнопки-коробки */
+.y-link, .y-add-btn {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #555 !important;
+    background: none;
+    border: none;
+    padding: 0;
+    transition: color 0.3s;
+}
+
+.y-link:hover, .y-add-btn:hover {
+    color: #fff !important;
+}
+
+/* Эффект "подчеркивания" при наведении */
+.y-add-btn {
+    border-bottom: 1px solid #222;
+}
+/* Общие настройки */
+.ls-wide { letter-spacing: 2px; }
+.ls-tight { letter-spacing: -2px; }
+.hover-color:hover { filter: grayscale(0%); }
+
+.bg-black-75 { background: rgba(0,0,0,0.75); }
+
+/* Табы в стиле Yohji */
+.y-tab {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #666;
+    padding-bottom: 8px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+.y-tab.active, .y-tab:hover {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+}
+
+/* Ссылки-кнопки */
+.y-link-white {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+.y-link-white:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* Градиент для текста на слайдере */
+.bg-gradient-dark {
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 100%);
+}
+
+/* Убираем стандартные отступы контейнера для full-width эффекта */
+.container-fluid { padding-top: 2rem; }
+/* Табы и навигация в каталоге */
+.y-tab {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #a0a0a0; /* Было #666, сделали светлее */
+    padding-bottom: 8px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+/* Кнопки управления (Обзор / В коллекцию / Возврат) */
+.y-link-sm, 
+.y-add-btn-sm {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a0a0a0; /* Было #666, сделали светлее */
+    text-decoration: none;
+    background: none;
+    border: none;
+    padding: 0;
+    border-bottom: 1px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+    cursor: pointer;
+}
+.object-fit-cover { object-fit: cover; }
+/* Профиль */
+.y-profile-card {
+    background-color: #0a0a0a;
+    border: 1px solid #222;
+}
+
+.avatar-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-avatar {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1a1a1a;
+}
+
+.avatar-edit-btn {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: #3b82f6;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.avatar-edit-btn:hover { background: #2563eb; }
+
+/* Кастомные элементы списка заказов */
+.bg-dark-soft { background-color: #0d0d0d; }
+.order-item { transition: 0.3s; }
+.order-item:hover {
+    border-color: #3b82f6 !important;
+    background-color: #111;
+}
+
+.bg-success-soft { background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); }
+
+/* Стили чека */
+.key-box {
+    background: #080808 !important;
+    border-style: dashed !important;
+}
+
+code { color: #3b82f6; font-weight: bold; letter-spacing: 1px; }
+
+.ls-widest { letter-spacing: 4px; }
+<style>
+/* --- АДМИН-САЙДБАР --- */
+.admin-sidebar .nav-link {
+    color: #888;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding: 15px 20px;
+    border-left: 2px solid transparent;
+    transition: 0.3s;
+}
+.admin-sidebar .nav-link:hover { color: var(--y-white); background: rgba(255,255,255,0.05); }
+.admin-sidebar .nav-link.active {
+    color: var(--y-white) !important;
+    background: rgba(255,255,255,0.1);
+    border-left: 2px solid var(--y-white);
+    font-weight: bold;
+}
+
+/* --- ТАБЛИЦЫ: ИСПРАВЛЕННЫЙ СТИЛЬ --- */
+/* Убираем все ограничения цвета, задаем белый для всех элементов */
+.table-dark-yohji { 
+    --bs-table-bg: transparent; 
+    border-color: #333 !important; 
+    color: #ffffff !important; /* Ярко-белый по умолчанию */
+}
+
+.table-dark-yohji th { 
+    border-bottom: 2px solid #444 !important; 
+    text-transform: uppercase; 
+    font-size: 0.7rem !important; 
+    letter-spacing: 2px; 
+    color: #aaaaaa !important; /* Серый для заголовков */
+    padding: 15px !important;
+}
+
+.table-dark-yohji td { 
+    vertical-align: middle; 
+    border-bottom: 1px solid #222 !important; 
+    font-size: 0.85rem !important; 
+    color: #ffffff !important; /* БЕЛЫЙ для данных */
+    padding: 15px !important;
+}
+
+/* Принудительная окраска текста для всех ссылок и текстов внутри таблицы */
+.table-dark-yohji a { color: #ffffff !important; }
+.table-dark-yohji .text-secondary { color: #888 !important; }
+
+/* --- МОДАЛЬНЫЕ ОКНА: ЦВЕТА --- */
+.modal-content {
+    background-color: #050505 !important;
+    border: 1px solid #333 !important;
+}
+
+.modal-body .form-control, 
+.modal-body .form-select, 
+.modal-body textarea {
+    background-color: #000 !important;
+    color: #ffffff !important; /* Текст белый */
+    border: 1px solid #444 !important;
+    border-radius: 0 !important;
+}
+
+/* placeholder для полей ввода */
+.modal-body .form-control::placeholder {
+    color: #444 !important;
+}
+
+/* --- ПЕЧАТЬ --- */
+@media print {
+    body { background: white !important; color: black !important; }
+    .no-print { display: none !important; }
+    .table-dark-yohji { color: black !important; border: 1px solid #000 !important; }
+}
+</style>
